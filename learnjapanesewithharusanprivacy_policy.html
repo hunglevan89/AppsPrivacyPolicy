@@ -4,242 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Easy Japanese — Haru-san</title>
-  <style>
-    :root {
-      --bg: #FAF8F5;
-      --surface: #FFFFFF;
-      --text: #1E2430;
-      --muted: #5A6475;
-      --primary: #C41E3A;
-      --indigo: #1B2A4A;
-      --border: #E6E1DA;
-      --badge-bg: #FCECEF;
-      --note-bg: #F3F6FB;
-      --shadow: 0 4px 20px rgba(27, 42, 74, 0.06);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111520;
-        --surface: #1A2030;
-        --text: #EEF2F8;
-        --muted: #A4B0C4;
-        --primary: #F25C73;
-        --indigo: #D8E2F5;
-        --border: #2B344A;
-        --badge-bg: rgba(242, 92, 115, 0.16);
-        --note-bg: rgba(100, 140, 220, 0.12);
-        --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .header {
-      background: linear-gradient(135deg, #162244 0%, #243665 60%, #7C223B 100%);
-      color: #FFFFFF;
-      padding: 40px 20px 36px;
-      text-align: center;
-    }
-
-    .header-inner {
-      max-width: 840px;
-      margin: 0 auto;
-    }
-
-    .app-pill {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 999px;
-      padding: 4px 14px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      margin-bottom: 12px;
-    }
-
-    .header h1 {
-      margin: 0 0 8px;
-      font-size: clamp(1.7rem, 4vw, 2.3rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .header p {
-      margin: 0;
-      opacity: 0.88;
-      font-size: 0.96rem;
-    }
-
-    .lang-bar {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .lang-btn {
-      appearance: none;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(255, 255, 255, 0.1);
-      color: #FFFFFF;
-      padding: 7px 16px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s, border-color 0.2s;
-    }
-
-    .lang-btn.active,
-    .lang-btn:hover {
-      background: #FFFFFF;
-      color: #162244;
-      border-color: #FFFFFF;
-    }
-
-    .container {
-      max-width: 840px;
-      margin: -20px auto 56px;
-      padding: 0 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: clamp(22px, 4vw, 40px);
-      box-shadow: var(--shadow);
-    }
-
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 12px;
-      margin: 20px 0 28px;
-    }
-
-    .summary-item {
-      background: var(--note-bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-
-    .summary-item strong {
-      display: block;
-      color: var(--indigo);
-      font-size: 0.92rem;
-      margin-bottom: 4px;
-    }
-
-    .summary-item span {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    h2 {
-      color: var(--indigo);
-      font-size: 1.24rem;
-      margin: 30px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid var(--border);
-    }
-
-    h2:first-of-type {
-      margin-top: 8px;
-    }
-
-    p {
-      margin: 0 0 12px;
-    }
-
-    ul {
-      margin: 8px 0 14px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 6px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 14px 0 20px;
-      font-size: 0.92rem;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    th {
-      background: var(--note-bg);
-      color: var(--indigo);
-      font-weight: 700;
-    }
-
-    .callout {
-      background: var(--badge-bg);
-      border-left: 4px solid var(--primary);
-      border-radius: 8px;
-      padding: 14px 16px;
-      margin: 16px 0;
-      font-size: 0.94rem;
-    }
-
-    a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    code {
-      background: var(--note-bg);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.88em;
-    }
-
-    .footer {
-      text-align: center;
-      margin-top: 28px;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    .hidden {
-      display: none;
-    }
-  </style>
+  <meta name="description" content="Privacy Policy for Easy Japanese — Haru-san (com.harusan.easyjapanese), an educational Japanese language learning Android app." />
+  <link rel="stylesheet" href="./assets/style.css" />
 </head>
-<body>
-  <header class="header">
-    <div class="header-inner">
-      <div class="app-pill">com.harusan.easyjapanese</div>
+<body class="policy-page">
+  <nav class="site-nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">LH</span>
+        <span>Apps &amp; Privacy Hub</span>
+      </a>
+      <a class="nav-back" href="./index.html">&larr; All Apps</a>
+    </div>
+  </nav>
+
+  <header class="hero hero-policy">
+    <div class="hero-inner">
+      <div class="hero-kicker"><code>com.harusan.easyjapanese</code></div>
       <h1>Easy Japanese — Haru-san</h1>
-      <p id="subtitle">Privacy Policy &bull; Effective Date: December 27, 2026</p>
+      <p id="subtitle" class="hero-subtitle">Privacy Policy &bull; Effective Date: December 27, 2026</p>
+      <div class="hero-pills">
+        <span class="hero-pill">Audio Lessons</span>
+        <span class="hero-pill">Romaji &amp; Furigana</span>
+        <span class="hero-pill">Flashcards &amp; Games</span>
+      </div>
       <div class="lang-bar" role="group" aria-label="Language Selector">
         <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
         <button type="button" class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
@@ -247,9 +35,17 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="policy-main">
     <!-- ==================== ENGLISH VERSION ==================== -->
-    <article class="card" id="content-en" lang="en">
+    <article class="policy-card" id="content-en" lang="en">
+      <div class="meta-grid">
+        <div><strong>App Name:</strong> Easy Japanese — Haru-san</div>
+        <div><strong>Developer:</strong> Le Van Hung</div>
+        <div><strong>Package ID:</strong> <code>com.harusan.easyjapanese</code></div>
+        <div><strong>Effective Date:</strong> December 27, 2026</div>
+        <div><strong>Contact:</strong> <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></div>
+      </div>
+
       <p>
         This Privacy Policy explains how <strong>Easy Japanese — Haru-san</strong> (package name
         <code>com.harusan.easyjapanese</code>, referred to as "the App") handles user information.
@@ -298,37 +94,39 @@
         using HTTPS/TLS):
       </p>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Data Category</th>
-            <th>Examples</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Approximate Location</strong></td>
-            <td>IP address-derived country/region</td>
-            <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
-          </tr>
-          <tr>
-            <td><strong>App Interactions</strong></td>
-            <td>Ad views, ad clicks, product interactions</td>
-            <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
-          </tr>
-          <tr>
-            <td><strong>Crash Logs &amp; Diagnostics</strong></td>
-            <td>SDK crash traces, ad load latency, performance metrics</td>
-            <td>App functionality, Analytics, Advertising, Fraud prevention &amp; security</td>
-          </tr>
-          <tr>
-            <td><strong>Device or Other IDs</strong></td>
-            <td>Android Advertising ID (AD_ID), App Set ID</td>
-            <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Examples</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Approximate Location</strong></td>
+              <td>IP address-derived country/region</td>
+              <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+            </tr>
+            <tr>
+              <td><strong>App Interactions</strong></td>
+              <td>Ad views, ad clicks, product interactions</td>
+              <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+            </tr>
+            <tr>
+              <td><strong>Crash Logs &amp; Diagnostics</strong></td>
+              <td>SDK crash traces, ad load latency, performance metrics</td>
+              <td>App functionality, Analytics, Advertising, Fraud prevention &amp; security</td>
+            </tr>
+            <tr>
+              <td><strong>Device or Other IDs</strong></td>
+              <td>Android Advertising ID (<code>AD_ID</code>), App Set ID</td>
+              <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <p>Learn more about how Google handles advertising data:</p>
       <ul>
@@ -389,13 +187,25 @@
       </p>
       <p>
         <strong>Email:</strong>
-        <a href="mailto:support@easyjapanese-harusan.example.com">support@easyjapanese-harusan.example.com</a>
-        <!-- TODO: Replace with your real developer support email before uploading to Play Console -->
+        <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a>
       </p>
+
+      <div class="policy-footer-nav">
+        <a class="nav-back" href="./index.html">&larr; Back to All Apps</a>
+        <span>Support: <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></span>
+      </div>
     </article>
 
     <!-- ==================== VIETNAMESE VERSION ==================== -->
-    <article class="card hidden" id="content-vi" lang="vi">
+    <article class="policy-card hidden" id="content-vi" lang="vi">
+      <div class="meta-grid">
+        <div><strong>Ứng dụng:</strong> Easy Japanese — Haru-san</div>
+        <div><strong>Nhà phát triển:</strong> Le Van Hung</div>
+        <div><strong>Mã gói:</strong> <code>com.harusan.easyjapanese</code></div>
+        <div><strong>Ngày hiệu lực:</strong> 27/12/2026</div>
+        <div><strong>Liên hệ:</strong> <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></div>
+      </div>
+
       <p>
         Chính sách Quyền riêng tư này giải thích cách ứng dụng <strong>Easy Japanese — Haru-san</strong>
         (mã gói <code>com.harusan.easyjapanese</code>) xử lý thông tin người dùng. Chúng tôi tôn trọng quyền
@@ -444,37 +254,39 @@
         chính sách của Google (toàn bộ được <strong>mã hóa khi truyền tải</strong> qua HTTPS/TLS):
       </p>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Nhóm dữ liệu</th>
-            <th>Ví dụ</th>
-            <th>Mục đích sử dụng</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Vị trí gần đúng</strong></td>
-            <td>Quốc gia/khu vực suy ra từ địa chỉ IP</td>
-            <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
-          </tr>
-          <tr>
-            <td><strong>Tương tác trong ứng dụng</strong></td>
-            <td>Lượt xem quảng cáo, lượt nhấn quảng cáo</td>
-            <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
-          </tr>
-          <tr>
-            <td><strong>Nhật ký sự cố &amp; Chẩn đoán</strong></td>
-            <td>Báo cáo lỗi SDK, độ trễ tải quảng cáo, hiệu suất</td>
-            <td>Chức năng ứng dụng, Phân tích, Quảng cáo, Bảo mật &amp; chống gian lận</td>
-          </tr>
-          <tr>
-            <td><strong>Mã thiết bị hoặc ID khác</strong></td>
-            <td>Mã quảng cáo Android (AD_ID), App Set ID</td>
-            <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nhóm dữ liệu</th>
+              <th>Ví dụ</th>
+              <th>Mục đích sử dụng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Vị trí gần đúng</strong></td>
+              <td>Quốc gia/khu vực suy ra từ địa chỉ IP</td>
+              <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
+            </tr>
+            <tr>
+              <td><strong>Tương tác trong ứng dụng</strong></td>
+              <td>Lượt xem quảng cáo, lượt nhấn quảng cáo</td>
+              <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
+            </tr>
+            <tr>
+              <td><strong>Nhật ký sự cố &amp; Chẩn đoán</strong></td>
+              <td>Báo cáo lỗi SDK, độ trễ tải quảng cáo, hiệu suất</td>
+              <td>Chức năng ứng dụng, Phân tích, Quảng cáo, Bảo mật &amp; chống gian lận</td>
+            </tr>
+            <tr>
+              <td><strong>Mã thiết bị hoặc ID khác</strong></td>
+              <td>Mã quảng cáo Android (<code>AD_ID</code>), App Set ID</td>
+              <td>Quảng cáo/tiếp thị, Phân tích, Ngăn chặn gian lận &amp; bảo mật</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <p>Tìm hiểu thêm về cách Google xử lý dữ liệu quảng cáo:</p>
       <ul>
@@ -532,39 +344,37 @@
       </p>
       <p>
         <strong>Email:</strong>
-        <a href="mailto:support@easyjapanese-harusan.example.com">support@easyjapanese-harusan.example.com</a>
-        <!-- TODO: Thay bằng email hỗ trợ thật của bạn trước khi đưa lên Google Play Console -->
+        <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a>
       </p>
-    </article>
 
-    <footer class="footer">
-      &copy; 2026 Easy Japanese — Haru-san &bull; All rights reserved.
-    </footer>
+      <div class="policy-footer-nav">
+        <a class="nav-back" href="./index.html">&larr; Quay lại danh sách ứng dụng</a>
+        <span>Hỗ trợ: <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></span>
+      </div>
+    </article>
   </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Easy Japanese — Haru-san (<code>com.harusan.easyjapanese</code>). All rights reserved.</p>
+    <p><a href="./index.html">Apps &amp; Privacy Policy Hub</a> &bull; <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></p>
+  </footer>
 
   <script>
     function setLang(lang) {
-      const en = document.getElementById('content-en');
-      const vi = document.getElementById('content-vi');
-      const btnEn = document.getElementById('btn-en');
-      const btnVi = document.getElementById('btn-vi');
-      const subtitle = document.getElementById('subtitle');
+      var en = document.getElementById('content-en');
+      var vi = document.getElementById('content-vi');
+      var btnEn = document.getElementById('btn-en');
+      var btnVi = document.getElementById('btn-vi');
+      var subtitle = document.getElementById('subtitle');
 
-      if (lang === 'vi') {
-        en.classList.add('hidden');
-        vi.classList.remove('hidden');
-        btnEn.classList.remove('active');
-        btnVi.classList.add('active');
-        subtitle.innerHTML = 'Chính Sách Quyền Riêng Tư &bull; Ngày hiệu lực: 27/12/2026';
-        document.documentElement.lang = 'vi';
-      } else {
-        vi.classList.add('hidden');
-        en.classList.remove('hidden');
-        btnVi.classList.remove('active');
-        btnEn.classList.add('active');
-        subtitle.innerHTML = 'Privacy Policy &bull; Effective Date: December 27, 2026';
-        document.documentElement.lang = 'en';
-      }
+      en.classList.toggle('hidden', lang !== 'en');
+      vi.classList.toggle('hidden', lang !== 'vi');
+      btnEn.classList.toggle('active', lang === 'en');
+      btnVi.classList.toggle('active', lang === 'vi');
+      subtitle.innerHTML = lang === 'vi'
+        ? 'Chính Sách Quyền Riêng Tư &bull; Ngày hiệu lực: 27/12/2026'
+        : 'Privacy Policy &bull; Effective Date: December 27, 2026';
+      document.documentElement.lang = lang;
     }
   </script>
 </body>
