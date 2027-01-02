@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DeuLift: German A1–C1</title>
+  <meta name="description" content="Privacy Policy for DeuLift (com.languagelearning.german), an offline-first German CEFR A1–C1 language learning Android app." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent-der: #2563eb;
+      --accent-die: #e11d48;
+      --accent-das: #16a34a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --primary: #60a5fa;
+        --primary-soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    header p { margin: 0 auto; max-width: 680px; opacity: 0.9; font-size: 0.98rem; }
+    .pills {
+      display: inline-flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .lang-btn {
+      border: 1px solid rgba(255,255,255,0.35);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #fbbf24;
+      color: #0f172a;
+      border-color: #fbbf24;
+    }
+    main {
+      max-width: 860px;
+      margin: -20px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 12px 16px;
+      background: var(--primary-soft);
+      border-radius: 12px;
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 { margin: 16px 0 6px; font-size: 1.02rem; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--primary-soft); font-weight: 700; }
+    a { color: var(--primary); }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DeuLift — Privacy Policy</h1>
+    <p>German CEFR A1–C1 Language Learning Application (<code>com.languagelearning.german</code>)</p>
+    <div class="pills">
+      <span class="pill">der</span>
+      <span class="pill">die</span>
+      <span class="pill">das</span>
+      <span class="pill">Offline-First</span>
+    </div>
+    <div class="lang-bar">
+      <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+      <button id="btn-vi" class="lang-btn" onclick="setLang('vi')">Tiếng Việt</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ENGLISH VERSION ================= -->
+    <article id="content-en" class="card">
+      <div class="meta">
+        <div><strong>App Name:</strong> DeuLift: German A1–C1</div>
+        <div><strong>Package ID:</strong> <code>com.languagelearning.german</code></div>
+        <div><strong>Effective Date:</strong> January 2, 2027</div>
+        <div><strong>Contact:</strong> <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></div>
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>DeuLift</strong> ("we", "our", or "the App") handles information when you use our Android application. DeuLift is designed as an <strong>offline-first</strong> German language learning application and does not require account registration or login.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>All of your learning data is stored exclusively on your device using Android SQLite Room and Jetpack DataStore:</p>
+      <ul>
+        <li>Lesson progress, completion scores, daily study goal, streak count, and preferred CEFR level.</li>
+        <li>FSRS spaced-repetition flashcard schedules, Der-Die-Das drill accuracy, and Exam Game attempt history.</li>
+        <li>Selected interface language (English, Vietnamese, Russian, Simplified Chinese, Japanese, or Korean).</li>
+        <li>Optional Bring-Your-Own-Key (BYOK) AI API key, encrypted locally using <strong>Android Keystore (AES-256-GCM)</strong> and excluded from Android cloud backups.</li>
+      </ul>
+      <p>We do <strong>not</strong> operate user accounts and do <strong>not</strong> collect or upload your personal study history to our own servers.</p>
+
+      <h2>2. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+      <p>
+        DeuLift displays ads using the <strong>Google Mobile Ads SDK (AdMob)</strong> and manages regional privacy consent using the <strong>Google User Messaging Platform (UMP) SDK</strong> (for users in the EEA, UK, and other applicable jurisdictions).
+      </p>
+      <p>Depending on your region and your consent choices, Google AdMob and its certified ad technology partners may collect and process the following data over encrypted connections (HTTPS):</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Examples</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Device or other IDs</td>
+            <td>Android Advertising ID (<code>AD_ID</code>), App Set ID</td>
+            <td>Advertising, frequency capping, fraud prevention</td>
+          </tr>
+          <tr>
+            <td>Approximate Location</td>
+            <td>Coarse location inferred from IP address</td>
+            <td>Regional ad delivery &amp; consent compliance (EEA/UK)</td>
+          </tr>
+          <tr>
+            <td>App Interactions &amp; Diagnostics</td>
+            <td>Ad impressions, clicks, SDK crash/performance telemetry</td>
+            <td>Ad measurement, analytics, stability</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        You can review or change your ad privacy consent choices at any time in <strong>Settings → Privacy Policy &amp; Data Controls → Manage Ad Privacy Options (GDPR)</strong> (where applicable), or reset/opt out of personalized ads in your Android device settings (<em>Settings → Google → Ads</em>).
+      </p>
+      <p>
+        Learn how Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.
+      </p>
+
+      <h2>3. Optional BYOK Cloud AI Tutor (Google Gemini / OpenRouter)</h2>
+      <p>
+        By default, <strong>Lukas AI Tutor</strong> runs <strong>100% offline</strong> on your device using DeuLift's local German dictionary and grammar database.
+      </p>
+      <p>
+        Only if you explicitly switch to <strong>BYOK Cloud</strong> in Settings and enter your own API key will your tutor questions/writing prompts be sent directly from your device over HTTPS to your chosen provider:
+      </p>
+      <ul>
+        <li><strong>Google Gemini API</strong> (<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google Gemini API Terms &amp; Privacy</a>)</li>
+        <li><strong>OpenRouter API</strong> (<a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">OpenRouter Privacy Policy</a>)</li>
+      </ul>
+      <p>Your API key is never transmitted to DeuLift's developer and can be cleared in one tap inside Settings.</p>
+
+      <h2>4. Android Permissions</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Required to load AdMob ads, UMP consent forms, and optional BYOK Cloud AI requests.</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google Mobile Ads SDK for advertising measurement and personalization subject to user consent.</li>
+      </ul>
+      <p>DeuLift does <strong>not</strong> request Location, Camera, Microphone, Contacts, SMS, Call Log, or All-Files storage permissions.</p>
+
+      <h2>5. Backup, Export &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Android Auto Backup:</strong> Limited strictly to your local learning progress (<code>user_progress.db</code> and app preferences). Your encrypted BYOK API key is excluded.</li>
+        <li><strong>Manual JSON Backup:</strong> You may export or restore your local study progress via <em>Settings → Progress Backup &amp; Restore</em> using Android's system file picker.</li>
+        <li><strong>Deleting Your Data:</strong> Because DeuLift stores all study data locally without accounts, you can delete all data permanently at any time via <strong>Android Settings → Apps → DeuLift → Storage → Clear Storage</strong>, or by uninstalling the app.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        DeuLift is intended for learners aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your country). If you believe a child has provided personal data through a third-party service integrated in the app, please contact us so we can assist immediately.
+      </p>
+
+      <h2>7. Open-Source Content Attributions</h2>
+      <ul>
+        <li>CEFR A1–C1 German Vocabulary: <em>VocabForge German</em> (MIT License)</li>
+        <li>German Noun Plurals &amp; Genders: <em>gambolputty/german-nouns</em> / Wiktionary (CC BY-SA 4.0)</li>
+        <li>German Verb Conjugations: <em>viorelsfetea/german-verbs-database</em> / Wiktionary (CC BY-SA 4.0)</li>
+        <li>Multilingual Example Sentences: <em>Tatoeba Corpus</em> (CC BY 2.0 FR)</li>
+      </ul>
+
+      <h2>8. Changes to This Policy &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. The latest version is always published at this URL with the updated effective date.
+      </p>
+      <p>
+        Questions or privacy requests? Contact the developer at <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a>.
+      </p>
+    </article>
+
+    <!-- ================= VIETNAMESE VERSION ================= -->
+    <article id="content-vi" class="card hidden">
+      <div class="meta">
+        <div><strong>Ứng dụng:</strong> DeuLift: Học tiếng Đức A1–C1</div>
+        <div><strong>Package ID:</strong> <code>com.languagelearning.german</code></div>
+        <div><strong>Ngày hiệu lực:</strong> 02/01/2027</div>
+        <div><strong>Liên hệ:</strong> <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a></div>
+      </div>
+
+      <p>
+        Chính sách Quyền riêng tư này giải thích cách ứng dụng Android <strong>DeuLift</strong> xử lý dữ liệu khi bạn sử dụng ứng dụng. DeuLift được thiết kế theo hướng <strong>ưu tiên ngoại tuyến (offline-first)</strong> và không yêu cầu đăng ký hay đăng nhập tài khoản.
+      </p>
+
+      <h2>1. Dữ liệu lưu trữ cục bộ trên thiết bị</h2>
+      <ul>
+        <li>Tiến độ bài học, điểm số, mục tiêu học hằng ngày, chuỗi ngày học (Streak) và cấp độ CEFR hiện tại.</li>
+        <li>Lịch ôn thẻ FSRS, thống kê luyện giống từ Der-Die-Das và lịch sử điểm các ván Game ôn thi.</li>
+        <li>Ngôn ngữ hiển thị đã chọn (Tiếng Việt, Tiếng Anh, Tiếng Nga, Tiếng Trung, Tiếng Nhật, Tiếng Hàn).</li>
+        <li>API Key AI tùy chọn (BYOK) được mã hóa cục bộ bằng <strong>Android Keystore (AES-256-GCM)</strong> và bị loại trừ khỏi bản sao lưu đám mây Android.</li>
+      </ul>
+      <p>Chúng tôi <strong>không</strong> lưu trữ hay thu thập lịch sử học tập của bạn lên máy chủ riêng của nhà phát triển.</p>
+
+      <h2>2. Quảng cáo &amp; Đồng thuận (Google AdMob &amp; UMP)</h2>
+      <p>
+        DeuLift hiển thị quảng cáo thông qua <strong>Google Mobile Ads SDK (AdMob)</strong> và quản lý quyền đồng thuận theo khu vực bằng <strong>Google User Messaging Platform (UMP) SDK</strong> (áp dụng cho người dùng tại EEA/UK và các khu vực liên quan).
+      </p>
+      <p>Tùy theo khu vực và lựa chọn đồng thuận của bạn, Google AdMob có thể thu thập qua kết nối mã hóa HTTPS:</p>
+      <ul>
+        <li><strong>Mã định danh thiết bị:</strong> Advertising ID (<code>AD_ID</code>), App Set ID — phục vụ hiển thị quảng cáo, giới hạn tần suất và chống gian lận.</li>
+        <li><strong>Vị trí gần đúng (từ địa chỉ IP):</strong> phục vụ tuân thủ quy định vùng miền và phân phát quảng cáo phù hợp.</li>
+        <li><strong>Tương tác ứng dụng &amp; chẩn đoán:</strong> lượt hiển thị/nhấp quảng cáo, nhật ký lỗi kỹ thuật của SDK.</li>
+      </ul>
+      <p>
+        Bạn có thể thay đổi lựa chọn đồng thuận bất cứ lúc nào trong <strong>Cài đặt → Privacy Policy &amp; Data Controls → Manage Ad Privacy Options (GDPR)</strong> (tại khu vực áp dụng), hoặc tắt quảng cáo cá nhân hóa trong phần cài đặt hệ thống Android (<em>Cài đặt → Google → Quảng cáo</em>).
+      </p>
+
+      <h2>3. Tùy chọn Gia sư AI Đám mây (BYOK — Google Gemini / OpenRouter)</h2>
+      <p>
+        Mặc định, <strong>Gia sư Lukas AI</strong> hoạt động <strong>100% ngoại tuyến</strong> bằng từ điển và hệ thống ngữ pháp tích hợp trên máy. Chỉ khi bạn chủ động chọn chế độ <strong>BYOK Cloud</strong> trong Cài đặt và tự nhập API Key cá nhân, câu hỏi/bài viết tiếng Đức mới được gửi trực tiếp qua HTTPS đến nhà cung cấp bạn chọn (Google Gemini hoặc OpenRouter) theo chính sách quyền riêng tư của nhà cung cấp đó.
+      </p>
+
+      <h2>4. Quyền ứng dụng</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: tải quảng cáo AdMob, hộp thoại đồng thuận UMP và yêu cầu BYOK Cloud AI (nếu bạn bật).</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code>: dùng bởi Google Mobile Ads SDK theo cài đặt đồng thuận của người dùng.</li>
+      </ul>
+      <p>DeuLift <strong>không</strong> yêu cầu các quyền nhạy cảm như Vị trí GPS, Camera, Micro, Danh bạ, Tin nhắn SMS hay Truy cập toàn bộ tệp.</p>
+
+      <h2>5. Sao lưu &amp; Xóa dữ liệu</h2>
+      <ul>
+        <li>Bạn có thể xuất hoặc khôi phục tiến độ học dạng tệp JSON (kiểm định SHA-256) ngay trong mục <strong>Cài đặt → Progress Backup &amp; Restore</strong>.</li>
+        <li>Để xóa toàn bộ dữ liệu cục bộ vĩnh viễn, hãy vào <strong>Cài đặt Android → Ứng dụng → DeuLift → Bộ nhớ → Xóa dữ liệu</strong> hoặc gỡ cài đặt ứng dụng.</li>
+      </ul>
+
+      <h2>6. Quyền riêng tư của trẻ em</h2>
+      <p>
+        DeuLift hướng tới người học từ <strong>13 tuổi trở lên</strong>. Chúng tôi không cố ý thu thập dữ liệu cá nhân của trẻ em dưới 13 tuổi.
+      </p>
+
+      <h2>7. Liên hệ</h2>
+      <p>
+        Mọi thắc mắc về quyền riêng tư vui lòng gửi về email: <a href="mailto:hungle256@gmail.com">hungle256@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2027 DeuLift. Independent CEFR German Learning App (com.languagelearning.german).
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-vi').classList.toggle('hidden', lang !== 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
